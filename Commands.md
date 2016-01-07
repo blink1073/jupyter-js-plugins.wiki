@@ -1,5 +1,3 @@
-Commands:
-
 New File: (Accel N)
     Create a new file using the Filebrowser and open a new editor 
     in the dock panel.
